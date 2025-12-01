@@ -1,6 +1,6 @@
 # Detecção de Anomalias em Ambientes IoT Utilizando Machine Learning
 
-> **Projeto de Trabalho de Conclusão de Curso (TCC)** > **Curso:** [Nome do Seu Curso/Engenharia]  
+> **Projeto de Trabalho de Conclusão de Curso (TCC)** > **Curso:** [Analise e Desenvolvimento de Sistemas]  
 > **Autor:** Jean Carlo
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
@@ -115,6 +115,6 @@ python src/evaluation/eval_rf.py
 
 ## ✒️ Autor
 
-**Jean Carlo** *Graduando em Analise e Desenvolvimento de Sistemas* [\[LinkedIn\]](https://www.linkedin.com/in/jeancarlonunesdasilva/) | [\[Email\]](jeancarlonunessilva@gmail.com)
+**Jean Carlo** *Graduando em Analise e Desenvolvimento de Sistemas* [\[LinkedIn\]](https://www.linkedin.com/in/jeancarlonunesdasilva/) | [Entre em contato por E-mail](mailto:jeancarlonunessilva@gmail.com)
 
 -----
